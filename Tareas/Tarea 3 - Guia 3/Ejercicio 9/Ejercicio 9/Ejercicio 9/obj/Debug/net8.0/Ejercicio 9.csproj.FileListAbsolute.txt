@@ -1,0 +1,14 @@
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 3 - Guia 3\Ejercicio 9\Ejercicio 9\Ejercicio 9\bin\Debug\net8.0\Ejercicio 9.exe
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 3 - Guia 3\Ejercicio 9\Ejercicio 9\Ejercicio 9\bin\Debug\net8.0\Ejercicio 9.deps.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 3 - Guia 3\Ejercicio 9\Ejercicio 9\Ejercicio 9\bin\Debug\net8.0\Ejercicio 9.runtimeconfig.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 3 - Guia 3\Ejercicio 9\Ejercicio 9\Ejercicio 9\bin\Debug\net8.0\Ejercicio 9.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 3 - Guia 3\Ejercicio 9\Ejercicio 9\Ejercicio 9\bin\Debug\net8.0\Ejercicio 9.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 3 - Guia 3\Ejercicio 9\Ejercicio 9\Ejercicio 9\obj\Debug\net8.0\Ejercicio 9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 3 - Guia 3\Ejercicio 9\Ejercicio 9\Ejercicio 9\obj\Debug\net8.0\Ejercicio 9.AssemblyInfoInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 3 - Guia 3\Ejercicio 9\Ejercicio 9\Ejercicio 9\obj\Debug\net8.0\Ejercicio 9.AssemblyInfo.cs
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 3 - Guia 3\Ejercicio 9\Ejercicio 9\Ejercicio 9\obj\Debug\net8.0\Ejercicio 9.csproj.CoreCompileInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 3 - Guia 3\Ejercicio 9\Ejercicio 9\Ejercicio 9\obj\Debug\net8.0\Ejercicio 9.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 3 - Guia 3\Ejercicio 9\Ejercicio 9\Ejercicio 9\obj\Debug\net8.0\refint\Ejercicio 9.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 3 - Guia 3\Ejercicio 9\Ejercicio 9\Ejercicio 9\obj\Debug\net8.0\Ejercicio 9.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 3 - Guia 3\Ejercicio 9\Ejercicio 9\Ejercicio 9\obj\Debug\net8.0\Ejercicio 9.genruntimeconfig.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 3 - Guia 3\Ejercicio 9\Ejercicio 9\Ejercicio 9\obj\Debug\net8.0\ref\Ejercicio 9.dll

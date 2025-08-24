@@ -1,0 +1,14 @@
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 4 - Arreglos\otros\otros\bin\Debug\net8.0\otros.exe
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 4 - Arreglos\otros\otros\bin\Debug\net8.0\otros.deps.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 4 - Arreglos\otros\otros\bin\Debug\net8.0\otros.runtimeconfig.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 4 - Arreglos\otros\otros\bin\Debug\net8.0\otros.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 4 - Arreglos\otros\otros\bin\Debug\net8.0\otros.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 4 - Arreglos\otros\otros\obj\Debug\net8.0\otros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 4 - Arreglos\otros\otros\obj\Debug\net8.0\otros.AssemblyInfoInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 4 - Arreglos\otros\otros\obj\Debug\net8.0\otros.AssemblyInfo.cs
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 4 - Arreglos\otros\otros\obj\Debug\net8.0\otros.csproj.CoreCompileInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 4 - Arreglos\otros\otros\obj\Debug\net8.0\otros.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 4 - Arreglos\otros\otros\obj\Debug\net8.0\refint\otros.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 4 - Arreglos\otros\otros\obj\Debug\net8.0\otros.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 4 - Arreglos\otros\otros\obj\Debug\net8.0\otros.genruntimeconfig.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 4 - Arreglos\otros\otros\obj\Debug\net8.0\ref\otros.dll

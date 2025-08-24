@@ -1,0 +1,14 @@
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\pruba\bin\Debug\net8.0\pruba.exe
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\pruba\bin\Debug\net8.0\pruba.deps.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\pruba\bin\Debug\net8.0\pruba.runtimeconfig.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\pruba\bin\Debug\net8.0\pruba.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\pruba\bin\Debug\net8.0\pruba.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\pruba\obj\Debug\net8.0\pruba.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\pruba\obj\Debug\net8.0\pruba.AssemblyInfoInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\pruba\obj\Debug\net8.0\pruba.AssemblyInfo.cs
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\pruba\obj\Debug\net8.0\pruba.csproj.CoreCompileInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\pruba\obj\Debug\net8.0\pruba.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\pruba\obj\Debug\net8.0\refint\pruba.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\pruba\obj\Debug\net8.0\pruba.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\pruba\obj\Debug\net8.0\pruba.genruntimeconfig.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\pruba\obj\Debug\net8.0\ref\pruba.dll

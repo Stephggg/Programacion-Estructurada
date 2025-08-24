@@ -1,0 +1,14 @@
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\JuntarPrograma\JuntarPrograma\bin\Debug\net8.0\JuntarPrograma.exe
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\JuntarPrograma\JuntarPrograma\bin\Debug\net8.0\JuntarPrograma.deps.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\JuntarPrograma\JuntarPrograma\bin\Debug\net8.0\JuntarPrograma.runtimeconfig.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\JuntarPrograma\JuntarPrograma\bin\Debug\net8.0\JuntarPrograma.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\JuntarPrograma\JuntarPrograma\bin\Debug\net8.0\JuntarPrograma.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\JuntarPrograma\JuntarPrograma\obj\Debug\net8.0\JuntarPrograma.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\JuntarPrograma\JuntarPrograma\obj\Debug\net8.0\JuntarPrograma.AssemblyInfoInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\JuntarPrograma\JuntarPrograma\obj\Debug\net8.0\JuntarPrograma.AssemblyInfo.cs
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\JuntarPrograma\JuntarPrograma\obj\Debug\net8.0\JuntarPrograma.csproj.CoreCompileInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\JuntarPrograma\JuntarPrograma\obj\Debug\net8.0\JuntarPrograma.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\JuntarPrograma\JuntarPrograma\obj\Debug\net8.0\refint\JuntarPrograma.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\JuntarPrograma\JuntarPrograma\obj\Debug\net8.0\JuntarPrograma.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\JuntarPrograma\JuntarPrograma\obj\Debug\net8.0\JuntarPrograma.genruntimeconfig.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\JuntarPrograma\JuntarPrograma\obj\Debug\net8.0\ref\JuntarPrograma.dll

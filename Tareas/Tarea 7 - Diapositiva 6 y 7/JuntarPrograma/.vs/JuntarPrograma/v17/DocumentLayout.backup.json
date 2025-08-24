@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ingrid\\Documents\\Programacion Estructurada\\Tareas\\Tarea 7 - Diapositiva 6 y 7\\JuntarPrograma\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{50F69F93-4CF5-454F-9049-C1323B3B8013}|JuntarPrograma\\JuntarPrograma.csproj|c:\\users\\ingrid\\documents\\programacion estructurada\\tareas\\tarea 7 - diapositiva 6 y 7\\juntarprograma\\juntarprograma\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50F69F93-4CF5-454F-9049-C1323B3B8013}|JuntarPrograma\\JuntarPrograma.csproj|solutionrelative:juntarprograma\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ingrid\\Documents\\Programacion Estructurada\\Tareas\\Tarea 7 - Diapositiva 6 y 7\\JuntarPrograma\\JuntarPrograma\\Program.cs",
+              "RelativeDocumentMoniker": "JuntarPrograma\\Program.cs",
+              "ToolTip": "C:\\Users\\Ingrid\\Documents\\Programacion Estructurada\\Tareas\\Tarea 7 - Diapositiva 6 y 7\\JuntarPrograma\\JuntarPrograma\\Program.cs*",
+              "RelativeToolTip": "JuntarPrograma\\Program.cs*",
+              "ViewState": "AgIAADcAAAAAAAAAAAAcwEIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T01:38:49.104Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

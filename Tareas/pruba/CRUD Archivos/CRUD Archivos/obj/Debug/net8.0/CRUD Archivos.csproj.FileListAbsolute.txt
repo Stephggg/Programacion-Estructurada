@@ -1,0 +1,14 @@
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\CRUD Archivos\CRUD Archivos\bin\Debug\net8.0\CRUD Archivos.exe
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\CRUD Archivos\CRUD Archivos\bin\Debug\net8.0\CRUD Archivos.deps.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\CRUD Archivos\CRUD Archivos\bin\Debug\net8.0\CRUD Archivos.runtimeconfig.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\CRUD Archivos\CRUD Archivos\bin\Debug\net8.0\CRUD Archivos.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\CRUD Archivos\CRUD Archivos\bin\Debug\net8.0\CRUD Archivos.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\CRUD Archivos\CRUD Archivos\obj\Debug\net8.0\CRUD Archivos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\CRUD Archivos\CRUD Archivos\obj\Debug\net8.0\CRUD Archivos.AssemblyInfoInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\CRUD Archivos\CRUD Archivos\obj\Debug\net8.0\CRUD Archivos.AssemblyInfo.cs
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\CRUD Archivos\CRUD Archivos\obj\Debug\net8.0\CRUD Archivos.csproj.CoreCompileInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\CRUD Archivos\CRUD Archivos\obj\Debug\net8.0\CRUD Archivos.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\CRUD Archivos\CRUD Archivos\obj\Debug\net8.0\refint\CRUD Archivos.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\CRUD Archivos\CRUD Archivos\obj\Debug\net8.0\CRUD Archivos.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\CRUD Archivos\CRUD Archivos\obj\Debug\net8.0\CRUD Archivos.genruntimeconfig.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\pruba\CRUD Archivos\CRUD Archivos\obj\Debug\net8.0\ref\CRUD Archivos.dll

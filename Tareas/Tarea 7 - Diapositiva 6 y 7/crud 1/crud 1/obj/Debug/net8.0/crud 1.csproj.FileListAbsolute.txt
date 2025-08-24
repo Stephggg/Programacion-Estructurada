@@ -1,0 +1,14 @@
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\crud 1\crud 1\bin\Debug\net8.0\crud 1.exe
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\crud 1\crud 1\bin\Debug\net8.0\crud 1.deps.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\crud 1\crud 1\bin\Debug\net8.0\crud 1.runtimeconfig.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\crud 1\crud 1\bin\Debug\net8.0\crud 1.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\crud 1\crud 1\bin\Debug\net8.0\crud 1.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\crud 1\crud 1\obj\Debug\net8.0\crud 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\crud 1\crud 1\obj\Debug\net8.0\crud 1.AssemblyInfoInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\crud 1\crud 1\obj\Debug\net8.0\crud 1.AssemblyInfo.cs
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\crud 1\crud 1\obj\Debug\net8.0\crud 1.csproj.CoreCompileInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\crud 1\crud 1\obj\Debug\net8.0\crud 1.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\crud 1\crud 1\obj\Debug\net8.0\refint\crud 1.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\crud 1\crud 1\obj\Debug\net8.0\crud 1.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\crud 1\crud 1\obj\Debug\net8.0\crud 1.genruntimeconfig.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\crud 1\crud 1\obj\Debug\net8.0\ref\crud 1.dll

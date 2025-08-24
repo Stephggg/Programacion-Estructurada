@@ -1,0 +1,14 @@
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\xd\xd\bin\Debug\net8.0\xd.exe
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\xd\xd\bin\Debug\net8.0\xd.deps.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\xd\xd\bin\Debug\net8.0\xd.runtimeconfig.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\xd\xd\bin\Debug\net8.0\xd.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\xd\xd\bin\Debug\net8.0\xd.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\xd\xd\obj\Debug\net8.0\xd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\xd\xd\obj\Debug\net8.0\xd.AssemblyInfoInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\xd\xd\obj\Debug\net8.0\xd.AssemblyInfo.cs
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\xd\xd\obj\Debug\net8.0\xd.csproj.CoreCompileInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\xd\xd\obj\Debug\net8.0\xd.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\xd\xd\obj\Debug\net8.0\refint\xd.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\xd\xd\obj\Debug\net8.0\xd.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\xd\xd\obj\Debug\net8.0\xd.genruntimeconfig.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 7 - Diapositiva 6 y 7\xd\xd\obj\Debug\net8.0\ref\xd.dll

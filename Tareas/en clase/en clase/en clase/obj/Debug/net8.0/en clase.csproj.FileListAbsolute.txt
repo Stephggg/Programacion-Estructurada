@@ -1,0 +1,14 @@
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\en clase\en clase\obj\Debug\net8.0\en clase.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\en clase\en clase\obj\Debug\net8.0\en clase.AssemblyInfoInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\en clase\en clase\obj\Debug\net8.0\en clase.AssemblyInfo.cs
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\en clase\en clase\obj\Debug\net8.0\en clase.csproj.CoreCompileInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\en clase\en clase\bin\Debug\net8.0\en clase.exe
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\en clase\en clase\bin\Debug\net8.0\en clase.deps.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\en clase\en clase\bin\Debug\net8.0\en clase.runtimeconfig.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\en clase\en clase\bin\Debug\net8.0\en clase.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\en clase\en clase\bin\Debug\net8.0\en clase.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\en clase\en clase\obj\Debug\net8.0\en clase.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\en clase\en clase\obj\Debug\net8.0\refint\en clase.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\en clase\en clase\obj\Debug\net8.0\en clase.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\en clase\en clase\obj\Debug\net8.0\en clase.genruntimeconfig.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\en clase\en clase\obj\Debug\net8.0\ref\en clase.dll

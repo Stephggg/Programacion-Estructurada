@@ -1,0 +1,14 @@
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\cdddd\cdddd\bin\Debug\net8.0\cdddd.exe
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\cdddd\cdddd\bin\Debug\net8.0\cdddd.deps.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\cdddd\cdddd\bin\Debug\net8.0\cdddd.runtimeconfig.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\cdddd\cdddd\bin\Debug\net8.0\cdddd.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\cdddd\cdddd\bin\Debug\net8.0\cdddd.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\cdddd\cdddd\obj\Debug\net8.0\cdddd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\cdddd\cdddd\obj\Debug\net8.0\cdddd.AssemblyInfoInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\cdddd\cdddd\obj\Debug\net8.0\cdddd.AssemblyInfo.cs
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\cdddd\cdddd\obj\Debug\net8.0\cdddd.csproj.CoreCompileInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\cdddd\cdddd\obj\Debug\net8.0\cdddd.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\cdddd\cdddd\obj\Debug\net8.0\refint\cdddd.dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\cdddd\cdddd\obj\Debug\net8.0\cdddd.pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\cdddd\cdddd\obj\Debug\net8.0\cdddd.genruntimeconfig.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\en clase\cdddd\cdddd\obj\Debug\net8.0\ref\cdddd.dll

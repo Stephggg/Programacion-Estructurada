@@ -1,0 +1,14 @@
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 8 - Funciones\Funciones (20)\Funciones (20)\bin\Debug\net8.0\Funciones (20).exe
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 8 - Funciones\Funciones (20)\Funciones (20)\bin\Debug\net8.0\Funciones (20).deps.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 8 - Funciones\Funciones (20)\Funciones (20)\bin\Debug\net8.0\Funciones (20).runtimeconfig.json
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 8 - Funciones\Funciones (20)\Funciones (20)\bin\Debug\net8.0\Funciones (20).dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 8 - Funciones\Funciones (20)\Funciones (20)\bin\Debug\net8.0\Funciones (20).pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 8 - Funciones\Funciones (20)\Funciones (20)\obj\Debug\net8.0\Funciones (20).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 8 - Funciones\Funciones (20)\Funciones (20)\obj\Debug\net8.0\Funciones (20).AssemblyInfoInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 8 - Funciones\Funciones (20)\Funciones (20)\obj\Debug\net8.0\Funciones (20).AssemblyInfo.cs
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 8 - Funciones\Funciones (20)\Funciones (20)\obj\Debug\net8.0\Funciones (20).csproj.CoreCompileInputs.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 8 - Funciones\Funciones (20)\Funciones (20)\obj\Debug\net8.0\Funciones (20).dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 8 - Funciones\Funciones (20)\Funciones (20)\obj\Debug\net8.0\refint\Funciones (20).dll
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 8 - Funciones\Funciones (20)\Funciones (20)\obj\Debug\net8.0\Funciones (20).pdb
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 8 - Funciones\Funciones (20)\Funciones (20)\obj\Debug\net8.0\Funciones (20).genruntimeconfig.cache
+C:\Users\Ingrid\Documents\Programacion Estructurada\Tareas\Tarea 8 - Funciones\Funciones (20)\Funciones (20)\obj\Debug\net8.0\ref\Funciones (20).dll
